@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:icon="@android:drawable/ic_delete"
+        android:onClick="excluir"
+        android:title="Excluir" />
+
+    <item
+        android:icon="@android:drawable/ic_menu_edit"
+        android:onClick="atualizar"
+        android:title="Atualizar" />
+</menu>
